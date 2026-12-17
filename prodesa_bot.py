@@ -235,7 +235,7 @@ def ejecutar_saldo_por_id(chat_id, cid, reply_to_msg=None):
       f"🆔 *Crédito Activo:* `{num_credito}`\n"
       f"{tel_txt}\n"
       f"🗓️ *Inicio:* {fecha_ini} | *Vencimiento:* {fecha_venc}\n"
-      f"💵 *Monto:* ${monto:.2f} \vert{} *Cuota:*${cuota:.2f} ({dias} días)\n"
+      f"💵 *Monto:* ${monto:.2f} | *Cuota:*${cuota:.2f} ({dias} días)\n"
       f"⭐ *Calificación:* *{calif}* ({fallas} fallas)\n"
       f"💰 *Total Crédito:* ${total:.2f}\n"
       f"🔴 *SALDO PENDIENTE: ${saldo_actual:.2f}*\n"
